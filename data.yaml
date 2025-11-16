@@ -1,0 +1,2 @@
+yolo train model=yolov8n.pt data=data.yaml epochs=50 imgsz=640 
+yolo train model=yolov8n.pt data=data.yaml epochs=50 imgsz=640 cls_weights=[1.0, 1.0, 10.0]

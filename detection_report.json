@@ -1,0 +1,52 @@
+{
+    "протоколдоз-.pdf": {
+        "page_1": [
+            {
+                "category": "stamp",
+                "confidence": 0.9197933077812195,
+                "bbox": {
+                    "x_min": 573,
+                    "y_min": 1214,
+                    "width": 437,
+                    "height": 443
+                },
+                "page_size": {
+                    "width": 2380,
+                    "height": 3368
+                }
+            }
+        ],
+        "page_2": [
+            {
+                "category": "stamp",
+                "confidence": 0.9763019680976868,
+                "bbox": {
+                    "x_min": 797,
+                    "y_min": 1602,
+                    "width": 444,
+                    "height": 453
+                },
+                "page_size": {
+                    "width": 2380,
+                    "height": 3368
+                }
+            }
+        ],
+        "page_4": [
+            {
+                "category": "stamp",
+                "confidence": 0.9732776284217834,
+                "bbox": {
+                    "x_min": 601,
+                    "y_min": 2012,
+                    "width": 442,
+                    "height": 441
+                },
+                "page_size": {
+                    "width": 2380,
+                    "height": 3368
+                }
+            }
+        ]
+    }
+}

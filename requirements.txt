@@ -1,0 +1,8 @@
+#requirements.txt
+#основные зависимости 
+
+ultralytics     #фреймворк YOLOv8n
+numpy           #обработка изображений
+Pillow          #конвертация 
+PyMuPDF         #конвертация 
+opencv-python   #boundary boxes
